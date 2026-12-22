@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  --pine: #14352a;
+  --pine-deep: #0d241c;
+  --moss: #2f6a4a;
+  --leaf: #3f8a5c;
+  --bark: #6a4b34;
+  --gold: #e0a045;
+  --gold-deep: #8a5310;
+  --cream: #f4efe4;
+  --paper: #fffdf8;
+  --ink: #1b2420;
+  --muted: #5b675f;
+  --line: #ddd4c4;
+}
+
+@theme inline {
+  --color-pine: var(--pine);
+  --color-pine-deep: var(--pine-deep);
+  --color-moss: var(--moss);
+  --color-leaf: var(--leaf);
+  --color-bark: var(--bark);
+  --color-gold: var(--gold);
+  --color-gold-deep: var(--gold-deep);
+  --color-cream: var(--cream);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --font-sans: var(--font-source-sans);
+  --font-display: var(--font-fraunces);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-source-sans), "Segoe UI", sans-serif;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-fraunces), Georgia, serif;
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.prose-site p {
+  margin-top: 1rem;
+  line-height: 1.7;
+  color: #2c3832;
+}
+
+.prose-site h2 {
+  margin-top: 2.25rem;
+  font-size: 1.65rem;
+  line-height: 1.25;
+  color: var(--pine);
+}
+
+.prose-site h3 {
+  margin-top: 1.5rem;
+  font-size: 1.2rem;
+  color: var(--pine);
+}
+
+.prose-site ul {
+  margin-top: 0.85rem;
+  padding-left: 1.2rem;
+  list-style: disc;
+}
+
+.prose-site li {
+  margin-top: 0.4rem;
+  line-height: 1.65;
+}
+
+.prose-site a {
+  color: var(--moss);
+  font-weight: 600;
+  text-decoration: underline;
+}

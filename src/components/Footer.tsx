@@ -1,0 +1,69 @@
+import Link from "next/link";
+import { nav, site, telHref } from "@/lib/site";
+
+export function Footer() {
+  return (
+    <footer className="mt-auto bg-pine-deep text-cream">
+      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-3">
+        <div>
+          <p className="font-display text-xl text-white">{site.name}</p>
+          <p className="mt-2 text-sm leading-6 text-cream/80">
+            Tree removal, trimming, stump grinding, emergency storm work, and lot
+            clearing for Bangor and nearby Penobscot County towns.
+          </p>
+          <p className="mt-3 text-sm">
+            <a href={telHref()} className="font-semibold text-white hover:text-gold">
+              {site.phoneDisplay}
+            </a>
+          </p>
+        </div>
+        <div>
+          <p className="font-semibold text-white">Services</p>
+          <ul className="mt-3 grid gap-2 text-sm">
+            {nav.slice(0, 4).map((item) => (
+              <li key={item.href}>
+                <Link href={item.href} className="hover:text-white">
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link href="/#lot-clearing" className="hover:text-white">
+                Lot Clearing
+              </Link>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p className="font-semibold text-white">Company</p>
+          <ul className="mt-3 grid gap-2 text-sm">
+            <li>
+              <Link href="/service-areas" className="hover:text-white">
+                Service Areas
+              </Link>
+            </li>
+            <li>
+              <Link href="/about" className="hover:text-white">
+                About
+              </Link>
+            </li>
+            <li>
+              <Link href="/contact" className="hover:text-white">
+                Contact
+              </Link>
+            </li>
+            <li>
+              <a href="#quote" className="hover:text-white">
+                Free Estimate Form
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div className="border-t border-white/10 px-4 py-4 text-center text-xs text-cream/65">
+        © {new Date().getFullYear()} {site.name}. Serving Bangor, Brewer, Hampden,
+        Orono, Old Town, Veazie, Hermon, Glenburn, and surrounding Penobscot County.
+      </div>
+    </footer>
+  );
+}
