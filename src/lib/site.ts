@@ -7,7 +7,7 @@ export const site = {
   phoneTel: process.env.NEXT_PUBLIC_PHONE_TEL?.trim() || "2076905298",
   formspreeId: process.env.NEXT_PUBLIC_FORMSPREE_ID?.trim() || "mrpkyvow",
   formspreeEndpoint: "https://formspree.io/f/mrpkyvow",
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "",
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "bangortree@gmail.com",
   locality: "Bangor",
   region: "ME",
   regionName: "Maine",

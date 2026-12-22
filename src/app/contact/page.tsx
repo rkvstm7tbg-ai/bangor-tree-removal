@@ -66,14 +66,12 @@ export default function ContactPage() {
             surrounding Penobscot County. Estimates are on site, so include the town
             and a way to reach you.
           </p>
-          {site.email ? (
-            <p className="mt-4">
-              Email:{" "}
-              <a className="font-semibold text-moss underline" href={`mailto:${site.email}`}>
-                {site.email}
-              </a>
-            </p>
-          ) : null}
+          <p className="mt-4">
+            Email:{" "}
+            <a className="font-semibold text-moss underline" href={`mailto:${site.email}`}>
+              {site.email}
+            </a>
+          </p>
         </div>
       </section>
       <Faq items={faqs} heading="Contact questions" />

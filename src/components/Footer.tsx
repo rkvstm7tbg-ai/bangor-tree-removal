@@ -16,6 +16,11 @@ export function Footer() {
               {site.phoneDisplay}
             </a>
           </p>
+          <p className="mt-2 text-sm">
+            <a href={`mailto:${site.email}`} className="font-semibold text-white hover:text-gold">
+              {site.email}
+            </a>
+          </p>
         </div>
         <div>
           <p className="font-semibold text-white">Services</p>
