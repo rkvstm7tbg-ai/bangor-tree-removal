@@ -1,5 +1,5 @@
 export const site = {
-  name: "Bangor Tree Removal Pros",
+  name: "Bangor Tree Removal",
   domain: "bangortreeremoval.com",
   url: "https://bangortreeremoval.com",
   tagline: "Tree removal, trimming, and storm cleanup across Greater Bangor",

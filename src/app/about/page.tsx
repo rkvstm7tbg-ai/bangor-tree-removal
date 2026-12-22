@@ -12,7 +12,7 @@ import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "About Our Bangor Tree Service",
   description:
-    "Bangor Tree Removal Pros is a local tree service for Bangor, Maine. Free estimates, licensed and insured crews, and clear scopes for removal, trimming, and storm work.",
+    "Bangor Tree Removal is a local tree service for Bangor, Maine. Free estimates, licensed and insured crews, and clear scopes for removal, trimming, and storm work.",
   alternates: { canonical: "/about" },
 };
 
@@ -47,7 +47,7 @@ export default function AboutPage() {
       <PageIntro
         eyebrow="About"
         title="A Bangor Tree Crew Focused on Safe Work and Straight Answers"
-        lead="Bangor Tree Removal Pros is built for homeowners who want a hazardous tree handled correctly, a fair estimate, and a yard they can use when the truck leaves."
+        lead="Bangor Tree Removal is built for homeowners who want a hazardous tree handled correctly, a fair estimate, and a yard they can use when the truck leaves."
         image={photos.graftonBirches}
       />
       <TrustBar />

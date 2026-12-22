@@ -10,7 +10,7 @@ import { site, telHref } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact for a Free Tree Estimate in Bangor",
   description:
-    "Contact Bangor Tree Removal Pros for a free tree removal, trimming, stump grinding, or emergency estimate in Bangor, ME and nearby Penobscot County towns.",
+    "Contact Bangor Tree Removal for a free tree removal, trimming, stump grinding, or emergency estimate in Bangor, ME and nearby Penobscot County towns.",
   alternates: { canonical: "/contact" },
 };
 
@@ -44,7 +44,7 @@ export default function ContactPage() {
       />
       <PageIntro
         eyebrow="Contact"
-        title="Contact Bangor Tree Removal Pros"
+        title="Contact Bangor Tree Removal"
         lead="Call for emergency tree service, or send the form for a free estimate on removal, trimming, stump grinding, and lot clearing in Bangor and nearby towns."
       />
       <TrustBar />

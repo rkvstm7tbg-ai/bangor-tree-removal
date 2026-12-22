@@ -1,4 +1,4 @@
-# Bangor Tree Removal Pros
+# Bangor Tree Removal
 
 Lead-generation website for tree services in Bangor, Maine. Built with Next.js App Router and Tailwind CSS so it can deploy on Vercel.
 

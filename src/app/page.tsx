@@ -97,7 +97,7 @@ export default function HomePage() {
               Professional Tree Removal & Trimming in Bangor, Maine — Free Estimates, Fast Response
             </h1>
             <p className="mt-4 max-w-xl text-lg leading-8 text-cream/90">
-              Bangor Tree Removal Pros handles hazardous removals, pruning, stump grinding,
+              Bangor Tree Removal handles hazardous removals, pruning, stump grinding,
               storm damage, and lot clearing for homeowners who need the work done safely
               and the yard left usable. Call or send the form for a free estimate.
             </p>

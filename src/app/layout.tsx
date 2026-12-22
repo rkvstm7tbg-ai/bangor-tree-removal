@@ -21,8 +21,8 @@ const sourceSans = Source_Sans_3({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Tree Removal Bangor ME | Bangor Tree Removal Pros",
-    template: "%s | Bangor Tree Removal Pros",
+    default: "Tree Removal Bangor ME | Bangor Tree Removal",
+    template: "%s | Bangor Tree Removal",
   },
   description:
     "Tree removal, trimming, stump grinding, and emergency tree service in Bangor, Maine. Free estimates for Brewer, Hampden, Orono, and Penobscot County.",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: site.name,
-    title: "Tree Removal Bangor ME | Bangor Tree Removal Pros",
+    title: "Tree Removal Bangor ME | Bangor Tree Removal",
     description:
       "Professional tree removal and trimming in Bangor, Maine. Free estimates, fast response, and emergency service across Penobscot County.",
     url: site.url,
