@@ -4,7 +4,9 @@ import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { PageIntro } from "@/components/PageIntro";
 import { QuoteSection } from "@/components/QuoteSection";
+import { PagePhoto } from "@/components/MainePhoto";
 import { TrustBar } from "@/components/TrustBar";
+import { photos } from "@/lib/photos";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -59,8 +61,10 @@ export default function StumpGrindingPage() {
         eyebrow="Stump grinding · Bangor, ME"
         title="Stump Grinding in Bangor, ME After Removal or Years of Waiting"
         lead="A leftover stump wrecks mowing, catches a plow, and keeps reminding you of the tree that used to be there. Grinding takes it below grade so the yard can be finished."
+        image={photos.marshIsland}
       />
       <TrustBar />
+      <PagePhoto photo={photos.marshIsland} />
       <article className="prose-site mx-auto max-w-3xl px-4 py-10">
         <h2>Why stumps stay a problem in Bangor yards</h2>
         <p>

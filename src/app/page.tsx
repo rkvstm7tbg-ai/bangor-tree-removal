@@ -3,7 +3,9 @@ import Link from "next/link";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { LeadForm } from "@/components/LeadForm";
+import { MainePhoto } from "@/components/MainePhoto";
 import { TrustBar } from "@/components/TrustBar";
+import { photos } from "@/lib/photos";
 import { faqSchema } from "@/lib/schema";
 import { site, telHref } from "@/lib/site";
 
@@ -66,8 +68,27 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={faqSchema(faqs)} />
-      <section className="bg-pine-deep text-cream">
-        <div className="mx-auto grid max-w-6xl items-start gap-8 px-4 py-12 lg:grid-cols-[1.15fr_0.85fr]">
+      <section className="relative isolate overflow-hidden bg-pine-deep text-cream">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={photos.autumnBirches.src}
+          alt={photos.autumnBirches.alt}
+          width={photos.autumnBirches.width}
+          height={photos.autumnBirches.height}
+          loading="eager"
+          fetchPriority="high"
+          decoding="async"
+          className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-pine-deep/95 via-pine-deep/85 to-pine-deep/65"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-pine-deep/35 lg:bg-transparent"
+        />
+        <div className="mx-auto grid max-w-6xl items-start gap-8 px-4 py-14 lg:grid-cols-[1.15fr_0.85fr] lg:py-20">
           <div>
             <p className="text-sm font-bold uppercase tracking-wide text-[#f3d7a1]">
               Bangor · Brewer · Hampden · Penobscot County
@@ -114,7 +135,26 @@ export default function HomePage() {
 
       <TrustBar />
 
-      <section className="mx-auto max-w-6xl px-4 py-12">
+      <section className="mx-auto max-w-6xl px-4 py-12" aria-labelledby="maine-trees">
+        <h2 id="maine-trees" className="font-display text-3xl text-pine">
+          The trees that make Maine, Maine
+        </h2>
+        <p className="mt-3 max-w-3xl leading-7 text-muted">
+          White pine, paper birch, maple, and spruce shape yards and woodlots from Bangor
+          to the coast. We care for these trees when they are healthy and handle them
+          safely when storms, age, or disease make them a hazard.
+        </p>
+        <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <MainePhoto photo={photos.graftonBirches} />
+          <MainePhoto photo={photos.acadiaLakeshore} />
+          <MainePhoto photo={photos.marshIsland} />
+          <MainePhoto photo={photos.sunlitWoods} />
+          <MainePhoto photo={photos.whitePineCoast} />
+          <MainePhoto photo={photos.autumnBirches} />
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 pb-12">
         <h2 className="font-display text-3xl text-pine">Tree services in Bangor and nearby towns</h2>
         <p className="mt-3 max-w-3xl leading-7 text-muted">
           Greater Bangor lots range from narrow West Side yards to wooded acreage north of

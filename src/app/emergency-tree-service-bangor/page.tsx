@@ -4,7 +4,9 @@ import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { PageIntro } from "@/components/PageIntro";
 import { QuoteSection } from "@/components/QuoteSection";
+import { PagePhoto } from "@/components/MainePhoto";
 import { TrustBar } from "@/components/TrustBar";
+import { photos } from "@/lib/photos";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -59,6 +61,7 @@ export default function EmergencyPage() {
         eyebrow="Emergency tree service · Bangor, ME"
         title="Emergency Tree Removal in Bangor for Storm, Ice, and Wind Damage"
         lead="If anyone is hurt, call 911. If the tree is on a power line, stay clear and call the utility. Then call with the address and what the tree is touching so the weight can come off the house, car, or driveway."
+        image={photos.whitePineCoast}
       />
       <aside className="border-b border-[#e2c48a] bg-[#f8efe3]">
         <p className="mx-auto max-w-3xl px-4 py-4 text-base font-semibold leading-7 text-ink">
@@ -66,6 +69,7 @@ export default function EmergencyPage() {
         </p>
       </aside>
       <TrustBar />
+      <PagePhoto photo={photos.whitePineCoast} />
       <article className="prose-site mx-auto max-w-3xl px-4 py-10">
         <h2>Storms that put Bangor trees on houses</h2>
         <p>

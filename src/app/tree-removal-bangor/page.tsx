@@ -4,7 +4,9 @@ import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { PageIntro } from "@/components/PageIntro";
 import { QuoteSection } from "@/components/QuoteSection";
+import { PagePhoto } from "@/components/MainePhoto";
 import { TrustBar } from "@/components/TrustBar";
+import { photos } from "@/lib/photos";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -59,8 +61,10 @@ export default function TreeRemovalPage() {
         eyebrow="Tree removal · Bangor, ME"
         title="Tree Removal in Bangor, ME for Hazardous and Unwanted Trees"
         lead="Dead ash, split maple, and pine leaning over a roof do not get safer by waiting. We remove trees on city lots and larger parcels, then clear the wood and brush so the yard is usable again."
+        image={photos.acadiaLakeshore}
       />
       <TrustBar />
+      <PagePhoto photo={photos.acadiaLakeshore} />
       <article className="prose-site mx-auto max-w-3xl px-4 py-10">
         <h2>When removal is the right call</h2>
         <p>

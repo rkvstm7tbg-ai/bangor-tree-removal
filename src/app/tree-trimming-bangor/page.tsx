@@ -4,7 +4,9 @@ import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { PageIntro } from "@/components/PageIntro";
 import { QuoteSection } from "@/components/QuoteSection";
+import { PagePhoto } from "@/components/MainePhoto";
 import { TrustBar } from "@/components/TrustBar";
+import { photos } from "@/lib/photos";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -59,8 +61,10 @@ export default function TreeTrimmingPage() {
         eyebrow="Tree trimming · Bangor, ME"
         title="Tree Trimming and Pruning in Bangor, Maine"
         lead="Good pruning keeps limbs off the roof, opens a driveway, and removes cracked wood before the next ice storm. We prune for structure and clearance, then clean up the brush."
+        image={photos.graftonBirches}
       />
       <TrustBar />
+      <PagePhoto photo={photos.graftonBirches} />
       <article className="prose-site mx-auto max-w-3xl px-4 py-10">
         <h2>Pruning that holds up to Maine weather</h2>
         <p>
