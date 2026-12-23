@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { nav, site, telHref } from "@/lib/site";
+import { townPages } from "@/lib/towns";
 
 export function Footer() {
   return (
@@ -33,8 +34,13 @@ export function Footer() {
               </li>
             ))}
             <li>
-              <Link href="/#lot-clearing" className="hover:text-white">
+              <Link href="/lot-clearing-bangor" className="hover:text-white">
                 Lot Clearing
+              </Link>
+            </li>
+            <li>
+              <Link href="/hazardous-ash-tree-removal-bangor" className="hover:text-white">
+                Hazardous Ash Removal
               </Link>
             </li>
           </ul>
@@ -64,6 +70,19 @@ export function Footer() {
             </li>
           </ul>
         </div>
+      </div>
+      <div className="border-t border-white/10">
+        <nav aria-label="Towns we serve" className="mx-auto max-w-6xl px-4 py-4 text-sm text-cream/80">
+          <span className="font-semibold text-white">Towns we serve: </span>
+          {townPages.map((town, index) => (
+            <span key={town.href}>
+              {index > 0 ? " · " : ""}
+              <Link href={town.href} className="hover:text-white">
+                {town.name}
+              </Link>
+            </span>
+          ))}
+        </nav>
       </div>
       <div className="border-t border-white/10 px-4 py-4 text-center text-xs text-cream/65">
         © {new Date().getFullYear()} {site.name}. Serving Bangor, Brewer, Hampden,

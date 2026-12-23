@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
@@ -8,13 +7,13 @@ import { PagePhoto } from "@/components/MainePhoto";
 import { TrustBar } from "@/components/TrustBar";
 import { photos } from "@/lib/photos";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Stump Grinding Bangor ME",
+export const metadata = pageMetadata({  title: "Stump Grinding Bangor ME",
   description:
     "Stump grinding in Bangor, Maine after tree removal or old leftover stumps. Free estimates for yards in Brewer, Hampden, Orono, and Penobscot County.",
-  alternates: { canonical: "/stump-grinding-bangor" },
-};
+  path: "/stump-grinding-bangor",
+});
 
 const faqs = [
   {

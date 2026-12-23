@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
@@ -6,17 +6,17 @@ import { LeadForm } from "@/components/LeadForm";
 import { MainePhoto } from "@/components/MainePhoto";
 import { TrustBar } from "@/components/TrustBar";
 import { photos } from "@/lib/photos";
-import { faqSchema } from "@/lib/schema";
+import { breadcrumbSchema, faqSchema } from "@/lib/schema";
+import { pageMetadata } from "@/lib/seo";
 import { site, telHref } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: {
-    absolute: "Tree Removal Bangor ME | Tree Service Near Bangor",
-  },
+export const metadata = pageMetadata({
+  title: "Tree Removal Bangor ME | Tree Service Near Bangor",
+  absoluteTitle: true,
   description:
     "Tree removal and trimming in Bangor, Maine with free estimates and fast response. Local crews for Brewer, Hampden, Orono, Old Town, and Penobscot County.",
-  alternates: { canonical: "/" },
-};
+  path: "/",
+});
 
 const faqs = [
   {
@@ -62,23 +62,32 @@ const services = [
     title: "Emergency Tree Service",
     text: "Trees and limbs on homes, cars, and driveways after nor’easters, ice, and summer wind.",
   },
+  {
+    href: "/lot-clearing-bangor",
+    title: "Lot Clearing",
+    text: "Selective clearing for house sites, driveways, views, and overgrown field edges around Greater Bangor.",
+  },
+  {
+    href: "/hazardous-ash-tree-removal-bangor",
+    title: "Hazardous Ash Tree Removal",
+    text: "Declining ash, including emerald ash borer damage, assessed and removed when it threatens a house, road, or yard.",
+  },
 ];
 
 export default function HomePage() {
   return (
     <>
       <JsonLd data={faqSchema(faqs)} />
+      <JsonLd data={breadcrumbSchema([{ name: "Home", path: "/" }])} />
       <section className="relative isolate overflow-hidden bg-pine-deep text-cream">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
+        <Image
           src={photos.autumnBirches.src}
           alt={photos.autumnBirches.alt}
-          width={photos.autumnBirches.width}
-          height={photos.autumnBirches.height}
-          loading="eager"
+          fill
+          sizes="100vw"
+          preload
           fetchPriority="high"
-          decoding="async"
-          className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
+          className="-z-20 object-cover object-center"
         />
         <div
           aria-hidden="true"
@@ -210,13 +219,19 @@ export default function HomePage() {
             poor-quality stems have taken over a parcel in Hermon, Glenburn, or rural
             Bangor. We walk the line you care about, mark what stays, and talk through
             access for equipment before any cutting starts. Stumps can be ground or left
-            high if the next step is excavation.
+            high if the next step is excavation.{" "}
+            <Link href="/lot-clearing-bangor">More about lot clearing in Bangor</Link>.
           </p>
           <h2>Towns we serve</h2>
           <p>
             Besides Bangor, crews cover{" "}
-            <Link href="/service-areas">Brewer, Hampden, Orono, Old Town, Veazie, Hermon, Glenburn</Link>
-            , and surrounding Penobscot County. If you are just outside that list, send the
+            <Link href="/tree-service-brewer-me">Brewer</Link>,{" "}
+            <Link href="/tree-service-hampden-me">Hampden</Link>,{" "}
+            <Link href="/tree-service-orono-me">Orono</Link>,{" "}
+            <Link href="/tree-service-old-town-me">Old Town</Link>, Veazie,{" "}
+            <Link href="/tree-service-hermon-me">Hermon</Link>, and Glenburn, plus
+            surrounding Penobscot County. See all{" "}
+            <Link href="/service-areas">service areas</Link>. If you are just outside that list, send the
             town name on the form and we will tell you whether the job is in range.
           </p>
         </div>

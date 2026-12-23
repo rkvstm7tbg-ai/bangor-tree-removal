@@ -13,8 +13,8 @@ export const photos = {
   autumnBirches: {
     src: "/images/maine-autumn-birches-acadia.jpg",
     alt: "Golden birch trees turning yellow in autumn below a granite cliff in Acadia National Park, Maine",
-    width: 2000,
-    height: 1333,
+    width: 1400,
+    height: 933,
     caption: "Autumn birches, Acadia National Park",
     credit: "Tim Sackton",
     creditUrl: "https://commons.wikimedia.org/wiki/File:Birches_in_Autumn.jpg",
@@ -23,8 +23,8 @@ export const photos = {
   graftonBirches: {
     src: "/images/maine-birches-grafton-notch.jpg",
     alt: "Tall birches and maples in gold and orange fall color lining the road through Grafton Notch State Park, Maine",
-    width: 2000,
-    height: 980,
+    width: 1400,
+    height: 686,
     caption: "Fall birches, Grafton Notch State Park",
     credit: "ChrisDag",
     creditUrl: "https://commons.wikimedia.org/wiki/File:Grafton_Notch_State_Park.jpg",
@@ -33,8 +33,8 @@ export const photos = {
   acadiaLakeshore: {
     src: "/images/maine-fall-colors-acadia-lakeshore.jpg",
     alt: "Tall pines and an orange maple beside red autumn shrubs on a lakeshore in Acadia National Park, Maine",
-    width: 1600,
-    height: 1200,
+    width: 1400,
+    height: 1050,
     caption: "Fall color along an Acadia lakeshore",
     credit: "National Park Service",
     creditUrl:
@@ -44,8 +44,8 @@ export const photos = {
   marshIsland: {
     src: "/images/maine-fall-colors-marsh-island-old-town.jpg",
     alt: "Red and orange fall maples and evergreens reflected in a pond on Marsh Island in Old Town, Maine",
-    width: 1600,
-    height: 1200,
+    width: 1400,
+    height: 1050,
     caption: "Fall colors on Marsh Island, Old Town",
     credit: "Fredlyfish4",
     creditUrl: "https://commons.wikimedia.org/wiki/File:Fall_Colors_on_Marsh_Island.JPG",
@@ -54,8 +54,8 @@ export const photos = {
   sunlitWoods: {
     src: "/images/maine-sunlit-woods-fall-creek.jpg",
     alt: "Morning sunlight filtering through yellow and green trees along a rocky creek in the Maine woods at peak fall color",
-    width: 1600,
-    height: 1067,
+    width: 1400,
+    height: 934,
     caption: "Sunlit Maine woods at peak fall color",
     credit: "John D.",
     creditUrl:
@@ -65,8 +65,8 @@ export const photos = {
   whitePineCoast: {
     src: "/images/maine-white-pine-acadia-coast.jpg",
     alt: "An eastern white pine overlooking the islands and blue water of the Maine coast in Acadia National Park",
-    width: 1600,
-    height: 1175,
+    width: 1400,
+    height: 1028,
     caption: "White pine on the Acadia coast",
     credit: "Harvey Barrison",
     creditUrl: "https://commons.wikimedia.org/wiki/File:Pinus_strobus_Acadia_0352.jpg",

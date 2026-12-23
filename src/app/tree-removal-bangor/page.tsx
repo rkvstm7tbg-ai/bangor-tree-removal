@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
@@ -8,13 +7,13 @@ import { PagePhoto } from "@/components/MainePhoto";
 import { TrustBar } from "@/components/TrustBar";
 import { photos } from "@/lib/photos";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Tree Removal Bangor ME",
+export const metadata = pageMetadata({  title: "Tree Removal Bangor ME",
   description:
     "Tree removal in Bangor, ME for hazardous, dead, leaning, and ash trees. Free estimates, careful rigging on tight lots, and cleanup across Penobscot County.",
-  alternates: { canonical: "/tree-removal-bangor" },
-};
+  path: "/tree-removal-bangor",
+});
 
 const faqs = [
   {

@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
 import { PageIntro } from "@/components/PageIntro";
@@ -6,13 +5,13 @@ import { QuoteSection } from "@/components/QuoteSection";
 import { TrustBar } from "@/components/TrustBar";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 import { site, telHref } from "@/lib/site";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Contact for a Free Tree Estimate in Bangor",
+export const metadata = pageMetadata({  title: "Contact for a Free Tree Estimate in Bangor",
   description:
     "Contact Bangor Tree Removal for a free tree removal, trimming, stump grinding, or emergency estimate in Bangor, ME and nearby Penobscot County towns.",
-  alternates: { canonical: "/contact" },
-};
+  path: "/contact",
+});
 
 const faqs = [
   {

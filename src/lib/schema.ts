@@ -12,6 +12,15 @@ const areaServed = [
   "Penobscot County, ME",
 ];
 
+const serviceCatalog = [
+  { name: "Tree Removal", path: "/tree-removal-bangor" },
+  { name: "Tree Trimming and Pruning", path: "/tree-trimming-bangor" },
+  { name: "Stump Grinding", path: "/stump-grinding-bangor" },
+  { name: "Emergency Tree Service", path: "/emergency-tree-service-bangor" },
+  { name: "Lot Clearing", path: "/lot-clearing-bangor" },
+  { name: "Hazardous Ash Tree Removal", path: "/hazardous-ash-tree-removal-bangor" },
+];
+
 export function localBusinessSchema() {
   const telephone = site.phoneDisplay;
 
@@ -35,7 +44,29 @@ export function localBusinessSchema() {
       "@type": "City",
       name,
     })),
-    priceRange: "$$",
+    logo: {
+      "@type": "ImageObject",
+      url: `${site.url}/icon.svg`,
+      width: 64,
+      height: 64,
+    },
+    image: [
+      `${site.url}/images/og-bangor-tree-removal.jpg`,
+      `${site.url}/images/maine-autumn-birches-acadia.jpg`,
+    ],
+    priceRange: "$",
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Tree services in Bangor, ME",
+      itemListElement: serviceCatalog.map((service) => ({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: service.name,
+          url: `${site.url}${service.path}`,
+        },
+      })),
+    },
     knowsAbout: [
       "Tree removal",
       "Tree trimming and pruning",

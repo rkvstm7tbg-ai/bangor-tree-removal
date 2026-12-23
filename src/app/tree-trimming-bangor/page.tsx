@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
@@ -8,13 +7,13 @@ import { PagePhoto } from "@/components/MainePhoto";
 import { TrustBar } from "@/components/TrustBar";
 import { photos } from "@/lib/photos";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Tree Trimming Bangor ME",
+export const metadata = pageMetadata({  title: "Tree Trimming Bangor ME",
   description:
     "Tree trimming and pruning in Bangor, Maine. Clear roofs, driveways, and storm-damaged limbs with licensed crews. Free estimates in Brewer, Hampden, and Orono.",
-  alternates: { canonical: "/tree-trimming-bangor" },
-};
+  path: "/tree-trimming-bangor",
+});
 
 const faqs = [
   {

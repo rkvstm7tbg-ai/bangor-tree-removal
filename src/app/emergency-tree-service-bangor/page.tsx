@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
@@ -8,13 +7,13 @@ import { PagePhoto } from "@/components/MainePhoto";
 import { TrustBar } from "@/components/TrustBar";
 import { photos } from "@/lib/photos";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Emergency Tree Removal Bangor",
+export const metadata = pageMetadata({  title: "Emergency Tree Removal Bangor",
   description:
     "Emergency tree service in Bangor, ME for storm, ice, and wind damage. Trees on houses, cars, and driveways. Fast response across Brewer and Penobscot County.",
-  alternates: { canonical: "/emergency-tree-service-bangor" },
-};
+  path: "/emergency-tree-service-bangor",
+});
 
 const faqs = [
   {

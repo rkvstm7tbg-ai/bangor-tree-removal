@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { site, telHref } from "@/lib/site";
 import type { SitePhoto } from "@/lib/photos";
 
@@ -16,16 +17,15 @@ export function PageIntro({
     <section className="relative isolate overflow-hidden bg-pine text-cream">
       {image ? (
         <>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          <Image
             src={image.src}
             alt=""
             aria-hidden="true"
-            width={image.width}
-            height={image.height}
-            loading="eager"
-            decoding="async"
-            className="absolute inset-0 -z-20 h-full w-full object-cover"
+            fill
+            sizes="100vw"
+            preload
+            fetchPriority="high"
+            className="-z-20 object-cover"
           />
           <div
             aria-hidden="true"

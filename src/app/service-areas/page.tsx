@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
@@ -6,13 +5,14 @@ import { PageIntro } from "@/components/PageIntro";
 import { QuoteSection } from "@/components/QuoteSection";
 import { TrustBar } from "@/components/TrustBar";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
+import { townPages } from "@/lib/towns";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Tree Service Areas Near Bangor ME",
+export const metadata = pageMetadata({  title: "Tree Service Areas Near Bangor ME",
   description:
     "Tree removal and trimming in Bangor, Brewer, Hampden, Orono, Old Town, Veazie, Hermon, Glenburn, and surrounding Penobscot County. Free estimates.",
-  alternates: { canonical: "/service-areas" },
-};
+  path: "/service-areas",
+});
 
 const faqs = [
   {
@@ -35,22 +35,27 @@ const faqs = [
 const towns = [
   {
     name: "Bangor",
+    href: "/",
     text: "City lots, street-adjacent yards, and wooded parcels north of downtown. We separate private trees from public street trees, which Bangor Public Works controls. Common calls include pine over garages, ash in decline, and storm limbs on older housing stock.",
   },
   {
     name: "Brewer",
+    href: "/tree-service-brewer-me",
     text: "Across the Penobscot from Bangor, with river wind and many compact residential lots. Removals often need sectional work rather than a straight fell. Ice and wind off the river show up first on exposed crowns.",
   },
   {
     name: "Hampden",
+    href: "/tree-service-hampden-me",
     text: "Larger yards and mixed woods along the Route 1A side of the metro. Homeowners here often want a hazardous tree out and the stump ground so the lawn reads as one piece again. Lot-edge clearing is common where fields meet woods.",
   },
   {
     name: "Orono",
+    href: "/tree-service-orono-me",
     text: "Homes and rentals near the University of Maine, plus wooded streets toward the Stillwater. Landlords call for cracked limbs over parking and tenants’ entries. Access can be tight on student-rental streets during the school year.",
   },
   {
     name: "Old Town",
+    href: "/tree-service-old-town-me",
     text: "River and island geography, older trees near water, and neighborhoods where a failed stem can reach a road quickly. Saturated soils after spring melt matter when we judge lean and root plate movement.",
   },
   {
@@ -59,6 +64,7 @@ const towns = [
   },
   {
     name: "Hermon",
+    href: "/tree-service-hermon-me",
     text: "Rural and suburban parcels west of Bangor. Emerald ash borer was detected in Hermon, so ash with thinning crowns deserves a closer look. Longer driveways and open drop zones change how equipment is staged.",
   },
   {
@@ -92,8 +98,21 @@ export default function ServiceAreasPage() {
         <div className="mt-6 grid gap-4 md:grid-cols-2">
           {towns.map((town) => (
             <article key={town.name} className="rounded-xl border border-line bg-white p-5">
-              <h2 className="font-display text-2xl text-pine">{town.name}</h2>
+              <h2 className="font-display text-2xl text-pine">
+                {"href" in town && town.href ? (
+                  <Link href={town.href} className="hover:underline">
+                    {town.name} tree service
+                  </Link>
+                ) : (
+                  town.name
+                )}
+              </h2>
               <p className="mt-2 leading-7 text-muted">{town.text}</p>
+              {"href" in town && town.href && town.href !== "/" ? (
+                <p className="mt-3 text-sm font-semibold text-moss">
+                  <Link href={town.href}>See tree service in {town.name}, ME</Link>
+                </p>
+              ) : null}
             </article>
           ))}
         </div>
@@ -111,6 +130,30 @@ export default function ServiceAreasPage() {
           <Link href="/contact">contact</Link>.
         </p>
       </article>
+      <section className="mx-auto max-w-3xl px-4 pb-6" aria-labelledby="more-services">
+        <h2 id="more-services" className="font-display text-2xl text-pine">
+          More services across these towns
+        </h2>
+        <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+          <li>
+            <Link href="/lot-clearing-bangor" className="font-semibold text-moss underline">
+              Lot clearing in Bangor and nearby towns
+            </Link>
+          </li>
+          <li>
+            <Link href="/hazardous-ash-tree-removal-bangor" className="font-semibold text-moss underline">
+              Hazardous ash tree removal
+            </Link>
+          </li>
+          {townPages.map((town) => (
+            <li key={town.href}>
+              <Link href={town.href} className="font-semibold text-moss underline">
+                Tree service in {town.name}, ME
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
       <Faq items={faqs} heading="Service area questions" />
       <QuoteSection
         source="/service-areas"

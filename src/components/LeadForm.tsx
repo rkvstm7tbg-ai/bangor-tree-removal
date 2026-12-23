@@ -1,6 +1,8 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { FormEvent, useEffect, useId, useRef, useState } from "react";
+import { markLeadSubmitted } from "@/components/ThankYouTracker";
 import { formspreeAction, serviceCities, site, telHref } from "@/lib/site";
 
 type Status = "idle" | "submitting" | "success" | "error";
@@ -10,6 +12,7 @@ export function LeadForm({ source }: { source: string }) {
   const [status, setStatus] = useState<Status>("idle");
   const [message, setMessage] = useState("");
   const statusRef = useRef<HTMLParagraphElement>(null);
+  const router = useRouter();
 
   useEffect(() => {
     if (message) {
@@ -45,7 +48,9 @@ export function LeadForm({ source }: { source: string }) {
 
       setStatus("success");
       setMessage("Thanks. We received your request and will follow up shortly.");
+      markLeadSubmitted(source);
       form.reset();
+      router.push("/thank-you");
     } catch {
       setStatus("error");
       setMessage("The form could not be sent. Please call");
@@ -83,8 +88,8 @@ export function LeadForm({ source }: { source: string }) {
 
       <div className="grid gap-3 sm:grid-cols-2">
         <label className="text-sm font-semibold text-pine">
-          Email
-          <input className={fieldClass} name="email" type="email" autoComplete="email" required />
+          Email <span className="font-normal text-muted">(optional)</span>
+          <input className={fieldClass} name="email" type="email" autoComplete="email" />
         </label>
         <label className="text-sm font-semibold text-pine">
           City
@@ -111,26 +116,35 @@ export function LeadForm({ source }: { source: string }) {
       </label>
 
       <label className="text-sm font-semibold text-pine">
-        What do you need done?
+        What do you need done? <span className="font-normal text-muted">(optional)</span>
         <textarea
           className={`${fieldClass} min-h-28`}
           name="job_details"
-          required
           placeholder="Removal, trimming, stump grinding, storm damage, lot clearing"
         />
       </label>
 
       <fieldset>
-        <legend className="text-sm font-semibold text-pine">Preferred contact</legend>
+        <legend className="text-sm font-semibold text-pine">
+          Preferred contact <span className="font-normal text-muted">(optional)</span>
+        </legend>
         <div className="mt-2 flex flex-wrap gap-4 text-sm">
           {["Phone call", "Text", "Email"].map((option) => (
             <label key={option} className="flex items-center gap-2">
-              <input type="radio" name="preferred_contact" value={option} required />
+              <input type="radio" name="preferred_contact" value={option} />
               {option}
             </label>
           ))}
         </div>
       </fieldset>
+
+      <p className="rounded-md bg-cream px-3 py-2 text-sm leading-6 text-pine">
+        Have photos of the tree? Text them to{" "}
+        <a href={`sms:${site.phoneTel}`} className="font-semibold underline">
+          {site.phoneDisplay}
+        </a>{" "}
+        for a faster estimate.
+      </p>
 
       <button
         type="submit"

@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
@@ -8,13 +7,13 @@ import { PagePhoto } from "@/components/MainePhoto";
 import { TrustBar } from "@/components/TrustBar";
 import { photos } from "@/lib/photos";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "About Our Bangor Tree Service",
+export const metadata = pageMetadata({  title: "About Our Bangor Tree Service",
   description:
     "Bangor Tree Removal is a local tree service for Bangor, Maine. Free estimates, licensed and insured crews, and clear scopes for removal, trimming, and storm work.",
-  alternates: { canonical: "/about" },
-};
+  path: "/about",
+});
 
 const faqs = [
   {

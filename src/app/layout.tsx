@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import { Fraunces, Source_Sans_3 } from "next/font/google";
+import { Analytics } from "@/components/Analytics";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { MobileCallBar } from "@/components/MobileCallBar";
+import { gscVerification } from "@/lib/analytics";
 import { localBusinessSchema } from "@/lib/schema";
+import { ogImage } from "@/lib/seo";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -35,7 +38,16 @@ export const metadata: Metadata = {
     description:
       "Professional tree removal and trimming in Bangor, Maine. Free estimates, fast response, and emergency service across Penobscot County.",
     url: site.url,
+    images: [ogImage],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Tree Removal Bangor ME | Bangor Tree Removal",
+    description:
+      "Professional tree removal and trimming in Bangor, Maine. Free estimates, fast response, and emergency service across Penobscot County.",
+    images: [ogImage.url],
+  },
+  ...(gscVerification ? { verification: { google: gscVerification } } : {}),
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -52,6 +64,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </main>
         <Footer />
         <MobileCallBar />
+        <Analytics />
       </body>
     </html>
   );
