@@ -11,7 +11,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({  title: "Tree Trimming Bangor ME",
   description:
-    "Tree trimming and pruning in Bangor, Maine. Clear roofs, driveways, and storm-damaged limbs with licensed crews. Free estimates in Brewer, Hampden, and Orono.",
+    "Tree trimming and pruning in Bangor, Maine. Clear roofs, driveways, and storm-damaged limbs with licensed local pros. Free estimates in Brewer, Hampden, and Orono.",
   path: "/tree-trimming-bangor",
 });
 
@@ -19,22 +19,22 @@ const faqs = [
   {
     question: "When is the best time to trim trees in Bangor?",
     answer:
-      "Deadwood and clearance pruning can be done in most seasons when the tree is safe to climb and the ground can take equipment. Late winter is a practical window for many hardwoods because the structure is easy to see. Oak pruning is often timed to reduce disease risk; we will say if timing matters for your tree.",
+      "Deadwood and clearance pruning can be done in most seasons when the tree is safe to climb and the ground can take equipment. Late winter is a practical window for many hardwoods because the structure is easy to see. Oak pruning is often timed to reduce disease risk; a local pro can say if timing matters for your tree.",
   },
   {
-    question: "Can you trim branches hanging over the roof?",
+    question: "Can branches hanging over the roof be trimmed?",
     answer:
-      "Yes. Roof clearance reduces abrasion, clogged valleys, and the chance a limb punches through in a wind or ice event. We prune back to a proper lateral where the tree allows it, rather than shearing the crown into a flat top.",
+      "Yes. Roof clearance reduces abrasion, clogged valleys, and the chance a limb punches through in a wind or ice event. Local pros prune back to a proper lateral where the tree allows it, rather than shearing the crown into a flat top.",
   },
   {
-    question: "Do you trim trees near power lines?",
+    question: "Can trees near power lines be trimmed?",
     answer:
-      "Service drops and primary lines are a utility matter when the work requires getting close to energized conductors. Stay back, and call the utility if a limb is on a line. We can prune clearance on the house side of a tree when it is safe and legal to do so.",
+      "Service drops and primary lines are a utility matter when the work requires getting close to energized conductors. Stay back, and call the utility if a limb is on a line. A qualified local pro can prune clearance on the house side of a tree when it is safe and legal to do so.",
   },
   {
     question: "Is topping a good way to shorten a tall pine?",
     answer:
-      "Topping leaves stubs that sprout weakly and decay. A tall pine that has become a hazard near a house is usually a removal or a carefully planned reduction, not a topped stem. We will tell you if the tree can be pruned safely or if it should come down.",
+      "Topping leaves stubs that sprout weakly and decay. A tall pine that has become a hazard near a house is usually a removal or a carefully planned reduction, not a topped stem. A local pro can tell you if the tree can be pruned safely or if it should come down.",
   },
 ];
 
@@ -59,7 +59,7 @@ export default function TreeTrimmingPage() {
       <PageIntro
         eyebrow="Tree trimming · Bangor, ME"
         title="Tree Trimming and Pruning in Bangor, Maine"
-        lead="Good pruning keeps limbs off the roof, opens a driveway, and removes cracked wood before the next ice storm. We prune for structure and clearance, then clean up the brush."
+        lead="Good pruning keeps limbs off the roof, opens a driveway, and removes cracked wood before the next ice storm. Local tree pros prune for structure and clearance, then clean up the brush."
         image={photos.graftonBirches}
       />
       <TrustBar />
@@ -73,7 +73,7 @@ export default function TreeTrimmingPage() {
           down without removing a healthy tree you still want for shade.
         </p>
         <p>
-          We climb or use a lift when the work requires leaving the ground. Maine treats
+          Pros climb or use a lift when the work requires leaving the ground. Maine treats
           that climbing prune work as licensed arborist work, which is one reason a cheap
           cash crew is a poor bargain. The person in the tree should be able to show a
           Maine arborist license.
@@ -86,10 +86,10 @@ export default function TreeTrimmingPage() {
           <li>Corrective pruning: storm stubs and old poor cuts cleaned up where the tree can still respond.</li>
           <li>View and light pruning: selective thinning on wooded lots in Hampden, Glenburn, and north Bangor.</li>
         </ul>
-        <h2>What we will not do to a tree</h2>
+        <h2>What a good tree pro will not do to a tree</h2>
         <p>
-          We do not top trees to make them shorter. We do not strip the interior bare
-          and leave a thin shell of leaves on the outside. Both practices create weakly
+          A good tree pro does not top trees to make them shorter, and does not strip
+          the interior bare and leave a thin shell of leaves on the outside. Both practices create weakly
           attached sprouts and more storm breakage later. If a tree is too close to the
           house to prune into a safe shape,{" "}
           <Link href="/tree-removal-bangor">removal</Link> is the honest recommendation.
@@ -99,7 +99,7 @@ export default function TreeTrimmingPage() {
           A limb that is cracked but still hanging is a pruning emergency, not a
           weekend project. Keep people out from under it. If the limb is on a line or
           has opened a hole in the roof, start with{" "}
-          <Link href="/emergency-tree-service-bangor">emergency tree service</Link>.
+          <Link href="/emergency-tree-service-bangor">storm-damage tree help</Link>.
           Once the immediate hazard is down, the rest of the crown can be cleaned so
           the tree is not left with torn stubs.
         </p>

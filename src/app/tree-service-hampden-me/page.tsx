@@ -13,7 +13,7 @@ export const metadata = pageMetadata({
 const faqs = [
   {
     question: "Can you clear the edge of a field or woodlot in Hampden?",
-    answer: "Yes. Lot-edge clearing can be selective, keeping healthy trees and removing brush, storm debris, and poor-quality stems. We walk the line with you and mark what stays before cutting starts.",
+    answer: "Yes. Lot-edge clearing can be selective, keeping healthy trees and removing brush, storm debris, and poor-quality stems. The local pro walks the line with you and marks what stays before cutting starts.",
   },
   {
     question: "Do you leave firewood from a removal?",
@@ -32,10 +32,10 @@ export default function Page() {
       breadcrumb="Tree Service Hampden ME"
       eyebrow="Hampden · Penobscot County, ME"
       title="Tree Service in Hampden, Maine"
-      lead="Hampden's larger yards and mixed woods south of Bangor bring a mix of single hazardous trees, stump grinding, and lot-edge clearing where fields meet woods. We handle all three."
+      lead="Hampden's larger yards and mixed woods south of Bangor bring a mix of single hazardous trees, stump grinding, and lot-edge clearing where fields meet woods. We connect Hampden homeowners with local tree pros for all three."
       photo={photos.graftonBirches}
       serviceName="Tree Service in Hampden, ME"
-      serviceDescription="Tree removal, trimming, stump grinding, emergency storm work, and lot clearing for yards and parcels in Hampden, Maine."
+      serviceDescription="Tree removal, trimming, stump grinding, storm-damage tree work, and lot clearing for yards and parcels in Hampden, Maine."
       areaServed={["Hampden, ME","Bangor, ME","Winterport, ME","Newburgh, ME"]}
       faqs={faqs}
       faqHeading="Hampden tree service questions"
@@ -45,7 +45,7 @@ export default function Page() {
     { href: "/tree-removal-bangor", label: "Tree removal in Bangor" },
     { href: "/tree-trimming-bangor", label: "Tree trimming and pruning" },
     { href: "/stump-grinding-bangor", label: "Stump grinding" },
-    { href: "/emergency-tree-service-bangor", label: "Emergency tree service" },
+    { href: "/emergency-tree-service-bangor", label: "Storm-damage tree requests" },
     { href: "/lot-clearing-bangor", label: "Lot clearing in Bangor and nearby towns" },
       ]}
     >
@@ -69,13 +69,14 @@ export default function Page() {
           <li><Link href="/tree-trimming-bangor">Tree trimming</Link> for clearance, crown cleaning, and view pruning.</li>
           <li><Link href="/stump-grinding-bangor">Stump grinding</Link> below grade for lawns, beds, and building pads.</li>
           <li><Link href="/lot-clearing-bangor">Lot clearing</Link> for house sites, driveways, and overgrown edges.</li>
-          <li><Link href="/emergency-tree-service-bangor">Emergency tree service</Link> after wind, ice, and snow.</li>
+          <li><Link href="/emergency-tree-service-bangor">Storm-damage tree requests</Link> after wind, ice, and snow.</li>
         </ul>
         <h2>Estimates in Hampden</h2>
         <p>
-          Estimates are free. We walk the property with you, look at the trees and access,
-          and explain the scope and cleanup before any work starts. If you are just outside
-          Hampden in Winterport or Newburgh, send the address and we will confirm whether
+          Estimates are free. A local tree pro walks the property with you, looks at the
+          trees and access, and explains the scope and cleanup before any work starts. If
+          you are just outside Hampden in Winterport or Newburgh, send the address and we
+          will confirm whether
           the job is in range.
         </p>
     </LocalPage>

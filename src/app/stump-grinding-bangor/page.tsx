@@ -74,7 +74,7 @@ export default function StumpGrindingPage() {
           you actually use.
         </p>
         <p>
-          We grind stumps left from our own removals and stumps left by earlier work,
+          Local pros grind stumps left after removals and stumps left by earlier work,
           storms, or a tree that was cut years ago. Diameter, height, species, and
           access set the time on the job. A wide pine stump with surface roots takes
           longer than a narrow birch.
@@ -84,7 +84,7 @@ export default function StumpGrindingPage() {
           The grinder has to reach the stump. Measure the gate, note steps, and tell us
           if the only path crosses a septic tank, a wet lawn, or a finished patio.
           Backyards in Veazie and older Bangor streets are often tighter than lots in
-          Glenburn or Hermon. If the machine cannot pass, we will say so before you
+          Glenburn or Hermon. If the machine cannot pass, the pro should say so before you
           book the day.
         </p>
         <h2>Before the grinder arrives</h2>

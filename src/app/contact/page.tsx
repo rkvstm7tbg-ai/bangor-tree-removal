@@ -9,7 +9,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({  title: "Contact for a Free Tree Estimate in Bangor",
   description:
-    "Contact Bangor Tree Removal for a free tree removal, trimming, stump grinding, or emergency estimate in Bangor, ME and nearby Penobscot County towns.",
+    "Contact Bangor Tree Removal for a free tree removal, trimming, stump grinding, or storm-damage estimate in Bangor, ME and nearby Penobscot County towns.",
   path: "/contact",
 });
 
@@ -22,7 +22,7 @@ const faqs = [
   {
     question: "How soon will someone get back to me?",
     answer:
-      "Quote requests are answered as quickly as the day’s emergency calls allow. If a tree is on a house or blocking an exit, call rather than waiting on the form.",
+      "Quote requests are answered quickly, and urgent storm-damage requests are prioritized. If a tree is on a house or blocking an exit, call rather than waiting on the form.",
   },
   {
     question: "Do you charge for estimates?",
@@ -44,7 +44,7 @@ export default function ContactPage() {
       <PageIntro
         eyebrow="Contact"
         title="Contact Bangor Tree Removal"
-        lead="Call for emergency tree service, or send the form for a free estimate on removal, trimming, stump grinding, and lot clearing in Bangor and nearby towns."
+        lead="Call for an urgent storm-damage tree request, or send the form for a free estimate on removal, trimming, stump grinding, and lot clearing in Bangor and nearby towns. We connect you with independent local tree pros."
       />
       <TrustBar />
       <section className="mx-auto grid max-w-6xl gap-6 px-4 py-10 md:grid-cols-2">

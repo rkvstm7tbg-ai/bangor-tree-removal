@@ -24,10 +24,10 @@ const faqs = [
   {
     question: "What does tree removal usually cost in the Bangor area?",
     answer:
-      "Price follows height, diameter, lean, nearby structures, and how far brush has to be carried. A small roadside stem is a different job from a 70-foot pine over a garage. We quote after seeing the tree, not from a generic online range.",
+      "Price follows height, diameter, lean, nearby structures, and how far brush has to be carried. A small roadside stem is a different job from a 70-foot pine over a garage. Local pros quote after seeing the tree, not from a generic online range.",
   },
   {
-    question: "Do you remove the stump too?",
+    question: "Is the stump removed too?",
     answer:
       "Removal takes the tree down and hauls or chips the wood and brush, depending on the estimate. The stump stays unless stump grinding is added. Many homeowners grind later in the same season once the yard dries out.",
   },
@@ -59,7 +59,7 @@ export default function TreeRemovalPage() {
       <PageIntro
         eyebrow="Tree removal · Bangor, ME"
         title="Tree Removal in Bangor, ME for Hazardous and Unwanted Trees"
-        lead="Dead ash, split maple, and pine leaning over a roof do not get safer by waiting. We remove trees on city lots and larger parcels, then clear the wood and brush so the yard is usable again."
+        lead="Dead ash, split maple, and pine leaning over a roof do not get safer by waiting. We connect you with independent local tree pros who remove trees on city lots and larger parcels, then clear the wood and brush so the yard is usable again."
         image={photos.acadiaLakeshore}
       />
       <TrustBar />
@@ -70,14 +70,14 @@ export default function TreeRemovalPage() {
           Pruning can save a tree with a few damaged limbs. Removal is the better plan
           when the trunk is cracked, the roots have lifted, more than half the crown is
           dead, or the tree has already started toward a house, garage, or road. In
-          Bangor we also see removals driven by emerald ash borer. Ash was found infested
+          Bangor, removals are also driven by emerald ash borer. Ash was found infested
           in Hermon, and private ash with heavy dieback can fail in wind once the wood
           dries and brittles.
         </p>
         <p>
           Other common removal trees around Penobscot County are aging white pine with
           included bark, storm-topped red maple, and birch that never recovered from ice.
-          A tree can look full of leaves in July and still be structurally done. We judge
+          A tree can look full of leaves in July and still be structurally done. A good pro judges
           the stem, roots, and target, not just the foliage.
         </p>
         <h2>Tight lots, river wind, and drop zones</h2>
@@ -86,7 +86,7 @@ export default function TreeRemovalPage() {
           the river have the same problem, plus exposure to wind off the Penobscot.
           Where a tree cannot be felled in one piece, it is climbed or reached with a
           lift and taken down in sections. Brush is chipped when the chipper can get
-          close; otherwise it is carried out. We talk about lawn protection, parked cars,
+          close; otherwise it is carried out. A good pro talks about lawn protection, parked cars,
           and overhead service drops before the first cut.
         </p>
         <h2>Private trees and city trees are different jobs</h2>
@@ -120,7 +120,7 @@ export default function TreeRemovalPage() {
       <QuoteSection
         source="/tree-removal-bangor"
         heading="Get a free tree removal estimate"
-        intro="Include the town, roughly how tall the tree is, and what it could hit. That is enough for us to schedule a look."
+        intro="Include the town, roughly how tall the tree is, and what it could hit. That is enough to get a local pro scheduled for a look."
       />
     </>
   );

@@ -9,8 +9,9 @@ export function Footer() {
         <div>
           <p className="font-display text-xl text-white">{site.name}</p>
           <p className="mt-2 text-sm leading-6 text-cream/80">
-            Tree removal, trimming, stump grinding, emergency storm work, and lot
-            clearing for Bangor and nearby Penobscot County towns.
+            A local referral service connecting Bangor and Central Maine homeowners
+            with independent local tree pros for removal, trimming, stump grinding,
+            storm-damage requests, and lot clearing.
           </p>
           <p className="mt-3 text-sm">
             <a href={telHref()} className="font-semibold text-white hover:text-gold">
@@ -85,8 +86,16 @@ export function Footer() {
         </nav>
       </div>
       <div className="border-t border-white/10 px-4 py-4 text-center text-xs text-cream/65">
-        © {new Date().getFullYear()} {site.name}. Serving Bangor, Brewer, Hampden,
-        Orono, Old Town, Veazie, Hermon, Glenburn, and surrounding Penobscot County.
+        <p className="mx-auto max-w-3xl">
+          {site.name} is a referral and matching service. We connect homeowners with
+          independent local tree service professionals and do not perform tree work
+          ourselves. Each provider is an independent business responsible for its own
+          licensing, insurance, estimates, and work.
+        </p>
+        <p className="mt-2">
+          © {new Date().getFullYear()} {site.name}. Serving Bangor, Brewer, Hampden,
+          Orono, Old Town, Veazie, Hermon, Glenburn, and surrounding Penobscot County.
+        </p>
       </div>
     </footer>
   );

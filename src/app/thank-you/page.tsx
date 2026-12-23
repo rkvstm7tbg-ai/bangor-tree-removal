@@ -26,7 +26,7 @@ export default function ThankYouPage() {
           <a href={telHref()} className="font-semibold underline">
             {site.phoneDisplay}
           </a>
-          . Texting photos of the tree helps us prepare a faster estimate.
+          . Texting photos of the tree helps the local pro prepare a faster estimate.
         </p>
         <p className="mt-2 leading-7 text-ink">
           You can also email{" "}

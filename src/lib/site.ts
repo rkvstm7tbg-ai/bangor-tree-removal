@@ -29,7 +29,7 @@ export const nav = [
   { href: "/tree-removal-bangor", label: "Tree Removal" },
   { href: "/tree-trimming-bangor", label: "Trimming" },
   { href: "/stump-grinding-bangor", label: "Stump Grinding" },
-  { href: "/emergency-tree-service-bangor", label: "Emergency" },
+  { href: "/emergency-tree-service-bangor", label: "Storm Damage" },
   { href: "/service-areas", label: "Service Areas" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
@@ -53,19 +53,19 @@ export const trustSignals = [
     detail: "On-site look at the tree, access, and cleanup before you decide.",
   },
   {
-    title: "Licensed & Insured",
-    detail: "Maine arborist work requires a state license and liability coverage.",
+    title: "Licensed & Insured Local Pros",
+    detail: "Maine arborist work requires a state license and liability coverage. Always ask to see both.",
   },
   {
     title: "Local Experts",
-    detail: "Crews who know Bangor lots, river wind, and Penobscot County trees.",
+    detail: "Local tree pros who know Bangor lots, river wind, and Penobscot County trees.",
   },
   {
     title: "Fast Response",
     detail: "Quote requests are answered quickly so hazardous trees do not wait.",
   },
   {
-    title: "Emergency Service Available",
-    detail: "Storm, ice, and wind damage that is on a house, car, or driveway.",
+    title: "Fast Local Response",
+    detail: "Urgent storm, ice, and wind damage requests for trees on a house, car, or driveway.",
   },
 ] as const;

@@ -13,7 +13,7 @@ export const metadata = pageMetadata({
 const faqs = [
   {
     question: "Can you clear a lot but keep the healthy trees?",
-    answer: "Yes. Selective clearing keeps healthy, well-placed trees and removes brush, storm debris, and poor-quality stems. We walk the line with you and mark what stays before cutting starts.",
+    answer: "Yes. Selective clearing keeps healthy, well-placed trees and removes brush, storm debris, and poor-quality stems. The local pro walks the line with you and marks what stays before cutting starts.",
   },
   {
     question: "What happens to stumps on a cleared lot?",
@@ -44,7 +44,7 @@ export default function Page() {
     { href: "/tree-removal-bangor", label: "Tree removal in Bangor" },
     { href: "/tree-trimming-bangor", label: "Tree trimming and pruning" },
     { href: "/stump-grinding-bangor", label: "Stump grinding" },
-    { href: "/emergency-tree-service-bangor", label: "Emergency tree service" },
+    { href: "/emergency-tree-service-bangor", label: "Storm-damage tree requests" },
     { href: "/hazardous-ash-tree-removal-bangor", label: "Hazardous ash tree removal" },
       ]}
     >
@@ -53,8 +53,8 @@ export default function Page() {
           Lot clearing is selective when you want to keep healthy trees and open a house
           site, driveway, or field edge. It is heavier when brush, storm debris, and
           poor-quality stems have taken over a parcel in Hermon, Glenburn, or rural Bangor.
-          We walk the line you care about, mark what stays, and talk through access for
-          equipment before any cutting starts.
+          A local pro walks the line you care about, marks what stays, and talks through
+          access for equipment before any cutting starts.
         </p>
         <h2>Common lot clearing projects</h2>
         <ul>

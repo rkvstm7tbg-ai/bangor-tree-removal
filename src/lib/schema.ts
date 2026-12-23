@@ -16,7 +16,7 @@ const serviceCatalog = [
   { name: "Tree Removal", path: "/tree-removal-bangor" },
   { name: "Tree Trimming and Pruning", path: "/tree-trimming-bangor" },
   { name: "Stump Grinding", path: "/stump-grinding-bangor" },
-  { name: "Emergency Tree Service", path: "/emergency-tree-service-bangor" },
+  { name: "Storm-Damage Tree Requests", path: "/emergency-tree-service-bangor" },
   { name: "Lot Clearing", path: "/lot-clearing-bangor" },
   { name: "Hazardous Ash Tree Removal", path: "/hazardous-ash-tree-removal-bangor" },
 ];
@@ -31,7 +31,7 @@ export function localBusinessSchema() {
     name: site.name,
     url: site.url,
     description:
-      "Tree removal, tree trimming, stump grinding, emergency storm tree service, and lot clearing in Bangor, Maine and surrounding Penobscot County towns.",
+      "Bangor Tree Removal is a local referral service that connects homeowners in Bangor, Maine and surrounding Penobscot County towns with independent local tree service professionals for tree removal, tree trimming, stump grinding, storm-damage tree work, and lot clearing.",
     ...(telephone ? { telephone } : {}),
     ...(site.email ? { email: site.email } : {}),
     address: {
@@ -71,7 +71,7 @@ export function localBusinessSchema() {
       "Tree removal",
       "Tree trimming and pruning",
       "Stump grinding",
-      "Emergency tree service",
+      "Storm-damage tree removal",
       "Lot clearing",
     ],
   };

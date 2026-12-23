@@ -18,15 +18,15 @@ const faqs = [
   {
     question: "Do you serve towns outside the list on this page?",
     answer:
-      "The regular area is Bangor and the nearby Penobscot County towns named here. If you are in a surrounding town such as Holden, Eddington, Orrington, or Levant, send the address. We will confirm whether the job is in range before scheduling.",
+      "The regular area is Bangor and the nearby Penobscot County towns named here. If you are in a surrounding town such as Holden, Eddington, Orrington, or Levant, send the address. We will confirm whether a local pro can cover the job before scheduling.",
   },
   {
     question: "Is travel included in the estimate?",
     answer:
-      "Estimates for towns in the core service area are free. The job price reflects the work, access, and cleanup. If a site is far out a rural road, we will say so when we confirm the visit.",
+      "Estimates for towns in the core service area are free. The job price reflects the work, access, and cleanup. If a site is far out a rural road, the local pro should say so when the visit is confirmed.",
   },
   {
-    question: "Can you work on camps and seasonal roads?",
+    question: "Can tree pros work on camps and seasonal roads?",
     answer:
       "Yes, when a truck and chipper can reach the site or the wood can be left in agreed lengths. Mud season and unplowed camp roads can delay equipment. Note the road condition on the form.",
   },
@@ -36,7 +36,7 @@ const towns = [
   {
     name: "Bangor",
     href: "/",
-    text: "City lots, street-adjacent yards, and wooded parcels north of downtown. We separate private trees from public street trees, which Bangor Public Works controls. Common calls include pine over garages, ash in decline, and storm limbs on older housing stock.",
+    text: "City lots, street-adjacent yards, and wooded parcels north of downtown. Local pros separate private trees from public street trees, which Bangor Public Works controls. Common calls include pine over garages, ash in decline, and storm limbs on older housing stock.",
   },
   {
     name: "Brewer",
@@ -56,7 +56,7 @@ const towns = [
   {
     name: "Old Town",
     href: "/tree-service-old-town-me",
-    text: "River and island geography, older trees near water, and neighborhoods where a failed stem can reach a road quickly. Saturated soils after spring melt matter when we judge lean and root plate movement.",
+    text: "River and island geography, older trees near water, and neighborhoods where a failed stem can reach a road quickly. Saturated soils after spring melt matter when judging lean and root plate movement.",
   },
   {
     name: "Veazie",
@@ -86,7 +86,7 @@ export default function ServiceAreasPage() {
       <PageIntro
         eyebrow="Penobscot County"
         title="Tree Service Areas Around Bangor, Maine"
-        lead="Crews work Bangor and the towns that share its weather, roads, and tree cover: Brewer, Hampden, Orono, Old Town, Veazie, Hermon, Glenburn, and surrounding Penobscot County."
+        lead="Local tree pros serve Bangor and the towns that share its weather, roads, and tree cover: Brewer, Hampden, Orono, Old Town, Veazie, Hermon, Glenburn, and surrounding Penobscot County."
       />
       <TrustBar />
       <section className="mx-auto max-w-6xl px-4 py-10">
@@ -120,13 +120,14 @@ export default function ServiceAreasPage() {
       <article className="prose-site mx-auto max-w-3xl px-4 pb-6">
         <h2>Surrounding Penobscot County</h2>
         <p>
-          We also take jobs in surrounding Penobscot County communities when the site
-          is reachable and the work matches the crew. That includes tree removal,
-          trimming, stump grinding, emergency storm calls, and lot clearing. Use the
+          We also connect homeowners in surrounding Penobscot County communities with
+          local tree pros when the site is reachable and a pro covers the work. That
+          includes tree removal, trimming, stump grinding, urgent storm-damage
+          requests, and lot clearing. Use the
           form and name the town. If you already know you need a specific service,
           start with{" "}
           <Link href="/tree-removal-bangor">tree removal</Link>,{" "}
-          <Link href="/emergency-tree-service-bangor">emergency service</Link>, or{" "}
+          <Link href="/emergency-tree-service-bangor">storm-damage tree help</Link>, or{" "}
           <Link href="/contact">contact</Link>.
         </p>
       </article>

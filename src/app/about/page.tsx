@@ -9,9 +9,9 @@ import { photos } from "@/lib/photos";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
-export const metadata = pageMetadata({  title: "About Our Bangor Tree Service",
+export const metadata = pageMetadata({  title: "About Bangor Tree Removal",
   description:
-    "Bangor Tree Removal is a local tree service for Bangor, Maine. Free estimates, licensed and insured crews, and clear scopes for removal, trimming, and storm work.",
+    "Bangor Tree Removal is a local referral service connecting Bangor, Maine homeowners with independent local tree pros. Free estimates and clear scopes for removal, trimming, and storm work.",
   path: "/about",
 });
 
@@ -29,7 +29,7 @@ const faqs = [
   {
     question: "Do you give written estimates?",
     answer:
-      "Yes. The estimate states the trees or stumps included, cleanup, and whether grinding or haul-away is extra. If the tree turns out to be hollow or hung up in a way that was not visible, we talk before the scope changes.",
+      "Yes. The estimate from the local pro states the trees or stumps included, cleanup, and whether grinding or haul-away is extra. If the tree turns out to be hollow or hung up in a way that was not visible, the pro should talk with you before the scope changes.",
   },
 ];
 
@@ -45,26 +45,28 @@ export default function AboutPage() {
       />
       <PageIntro
         eyebrow="About"
-        title="A Bangor Tree Crew Focused on Safe Work and Straight Answers"
-        lead="Bangor Tree Removal is built for homeowners who want a hazardous tree handled correctly, a fair estimate, and a yard they can use when the truck leaves."
+        title="Connecting Bangor Homeowners with Local Tree Pros"
+        lead="Bangor Tree Removal is a local referral service for homeowners who want a hazardous tree handled correctly, a fair estimate, and a yard they can use when the truck leaves."
         image={photos.graftonBirches}
       />
       <TrustBar />
       <PagePhoto photo={photos.graftonBirches} />
       <article className="prose-site mx-auto max-w-3xl px-4 py-10">
-        <h2>Who we work for</h2>
+        <h2>How Bangor Tree Removal works</h2>
         <p>
           Most calls come from people living with one problem tree: a pine over the
           kids’ rooms, an ash that dropped bark on the lawn, a maple that split in the
-          last wind, or a stump that has outlasted two mowers. We also clear lot edges
-          and storm debris for owners in Bangor and the towns around it. The work is
-          residential and light commercial yard work, not utility line clearance and
-          not city forestry contracts.
+          last wind, or a stump that has outlasted two mowers. Bangor Tree Removal
+          connects those homeowners with independent local tree service professionals
+          who handle removals, pruning, stump grinding, lot edges, and storm debris in
+          Bangor and the towns around it. We do not perform the tree work ourselves.
+          Requests are for residential and light commercial yard work, not utility line
+          clearance and not city forestry contracts.
         </p>
         <h2>How a job usually goes</h2>
         <ol className="mt-3 list-decimal space-y-2 pl-5 leading-7">
           <li>You call or send the form with the town and what you need done.</li>
-          <li>We schedule a free estimate and look at the tree, access, and targets.</li>
+          <li>A local tree pro schedules a free estimate and looks at the tree, access, and targets.</li>
           <li>You get a scope for removal, pruning, grinding, storm work, or clearing.</li>
           <li>The crew completes the work and leaves the site according to that scope.</li>
         </ol>
@@ -74,24 +76,24 @@ export default function AboutPage() {
           Public street trees need city permission. Private trees are the owner’s
           responsibility, including trees the city flags as a hazard. Emerald ash borer
           pressure from the Hermon detection changed how many owners look at ash.
-          Nor’easters and ice still decide which limbs fail first. We use that context
-          when we recommend pruning versus removal.
+          Nor’easters and ice still decide which limbs fail first. Local tree pros use
+          that context when recommending pruning versus removal.
         </p>
-        <h2>Licensed and insured work</h2>
+        <h2>Licensed and insured local pros</h2>
         <p>
           Maine requires a license for felling trees in developed areas, climbing to
           prune, and other listed arborist tasks. Stump grinding alone is treated
           differently under that licensing definition, and pesticide treatments need a
-          separate applicator license. We keep the claim simple: regulated tree work is
-          done by licensed and insured arborist crews, and you should ask to see the
-          paperwork. That is the same standard you should use with any company you
-          invite onto the property.
+          separate applicator license. Our guidance is simple: regulated tree work
+          should be done by licensed and insured arborist crews, and you should ask the
+          provider to see the paperwork before work starts. That is the same standard
+          you should use with any company you invite onto the property.
         </p>
-        <h2>What we will tell you plainly</h2>
+        <h2>What a good local pro will tell you plainly</h2>
         <ul>
-          <li>If a tree can stay with pruning, we will say that.</li>
-          <li>If a tree should come down, we will say why.</li>
-          <li>If the tree belongs to the city, we will point you to Bangor Forestry.</li>
+          <li>If a tree can stay with pruning, they will say that.</li>
+          <li>If a tree should come down, they will say why.</li>
+          <li>If the tree belongs to the city, they will point you to Bangor Forestry.</li>
           <li>If a line is involved, the utility comes first.</li>
         </ul>
         <p>

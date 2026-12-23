@@ -36,7 +36,7 @@ export default function Page() {
       breadcrumb="Hazardous Ash Tree Removal"
       eyebrow="Ash tree removal · Bangor, ME"
       title="Hazardous Ash Tree Removal in Bangor, Maine"
-      lead="Ash weakened by emerald ash borer becomes brittle and unpredictable. We assess declining ash near homes, driveways, and roads and remove hazardous trees safely."
+      lead="Ash weakened by emerald ash borer becomes brittle and unpredictable. We connect you with local tree pros who assess declining ash near homes, driveways, and roads and remove hazardous trees safely."
       photo={photos.autumnBirches}
       serviceName="Hazardous Ash Tree Removal in Bangor, ME"
       serviceDescription="Assessment and removal of hazardous, declining, and dead ash trees, including emerald ash borer damage, in Bangor, Maine and surrounding Penobscot County towns."
@@ -48,7 +48,7 @@ export default function Page() {
     { href: "/tree-removal-bangor", label: "Tree removal in Bangor" },
     { href: "/tree-trimming-bangor", label: "Tree trimming and pruning" },
     { href: "/stump-grinding-bangor", label: "Stump grinding" },
-    { href: "/emergency-tree-service-bangor", label: "Emergency tree service" },
+    { href: "/emergency-tree-service-bangor", label: "Storm-damage tree requests" },
     { href: "/tree-service-hermon-me", label: "Tree service in Hermon, ME" },
       ]}
     >
@@ -70,7 +70,7 @@ export default function Page() {
         </ul>
         <h2>Remove, monitor, or treat?</h2>
         <p>
-          Not every ash needs removal. We can look at the tree and tell you whether
+          Not every ash needs removal. A local tree pro can look at the tree and tell you whether
           removal, monitoring, or a conversation with a licensed pesticide applicator about
           treatment makes sense. A declining ash close to a house, driveway, sidewalk, or
           road is the one that usually cannot wait, because brittle ash can fail suddenly.

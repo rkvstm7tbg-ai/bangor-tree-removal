@@ -32,10 +32,10 @@ export default function Page() {
       breadcrumb="Tree Service Brewer ME"
       eyebrow="Brewer · Penobscot County, ME"
       title="Tree Service in Brewer, Maine"
-      lead="Brewer sits across the Penobscot River from Bangor, and wind off the river finds exposed crowns first. We remove, trim, and clean up trees on Brewer's compact residential lots with careful sectional work."
+      lead="Brewer sits across the Penobscot River from Bangor, and wind off the river finds exposed crowns first. We connect Brewer homeowners with local tree pros who remove, trim, and clean up trees on compact residential lots with careful sectional work."
       photo={photos.acadiaLakeshore}
       serviceName="Tree Service in Brewer, ME"
-      serviceDescription="Tree removal, trimming, stump grinding, emergency storm work, and lot clearing for homes in Brewer, Maine."
+      serviceDescription="Tree removal, trimming, stump grinding, storm-damage tree work, and lot clearing for homes in Brewer, Maine."
       areaServed={["Brewer, ME","Bangor, ME","Holden, ME","Eddington, ME"]}
       faqs={faqs}
       faqHeading="Brewer tree service questions"
@@ -45,7 +45,7 @@ export default function Page() {
     { href: "/tree-removal-bangor", label: "Tree removal in Bangor" },
     { href: "/tree-trimming-bangor", label: "Tree trimming and pruning" },
     { href: "/stump-grinding-bangor", label: "Stump grinding" },
-    { href: "/emergency-tree-service-bangor", label: "Emergency tree service" },
+    { href: "/emergency-tree-service-bangor", label: "Storm-damage tree requests" },
       ]}
     >
         <h2>Tree work on Brewer&apos;s river-side lots</h2>
@@ -67,7 +67,7 @@ export default function Page() {
           <li><Link href="/tree-removal-bangor">Tree removal</Link> for dead, leaning, storm-split, and hazardous trees.</li>
           <li><Link href="/tree-trimming-bangor">Tree trimming and pruning</Link> for roof, driveway, and sidewalk clearance.</li>
           <li><Link href="/stump-grinding-bangor">Stump grinding</Link> so the yard can be mowed and replanted.</li>
-          <li><Link href="/emergency-tree-service-bangor">Emergency tree service</Link> after wind, ice, and snow.</li>
+          <li><Link href="/emergency-tree-service-bangor">Storm-damage tree requests</Link> after wind, ice, and snow.</li>
           <li><Link href="/lot-clearing-bangor">Lot clearing</Link> for overgrown edges and building sites.</li>
         </ul>
         <h2>Estimates in Brewer</h2>
@@ -75,7 +75,7 @@ export default function Page() {
           A free estimate looks at the tree&apos;s condition, what sits under it, and how
           equipment reaches the yard. You get a clear scope of the work, how debris will be
           handled, and whether stump grinding is included. Brewer is minutes from Bangor
-          across the river, and we also serve nearby Holden and Eddington when the site is
+          across the river, and local pros also serve nearby Holden and Eddington when the site is
           reachable.
         </p>
     </LocalPage>

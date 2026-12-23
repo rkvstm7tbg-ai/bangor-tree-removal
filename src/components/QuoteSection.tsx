@@ -25,8 +25,8 @@ export function QuoteSection({
           </p>
           <ul className="mt-5 grid gap-2 text-sm text-ink">
             <li>Free estimates for removal, trimming, grinding, and storm work</li>
-            <li>Licensed and insured arborist crews</li>
-            <li>Emergency service available after wind, ice, and snow</li>
+            <li>Connect with licensed &amp; insured local pros</li>
+            <li>Urgent storm-damage requests after wind, ice, and snow</li>
           </ul>
         </div>
         <div className="rounded-xl border border-line bg-paper p-5 shadow-sm">

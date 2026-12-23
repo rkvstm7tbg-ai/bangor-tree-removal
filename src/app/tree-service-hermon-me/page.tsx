@@ -13,7 +13,7 @@ export const metadata = pageMetadata({
 const faqs = [
   {
     question: "Should I remove an ash tree in Hermon?",
-    answer: "Not every ash needs removal. Emerald ash borer was detected in Hermon, so ash with thinning crowns, bark splits, or heavy woodpecker activity deserves a closer look. We can assess the tree and explain whether removal, monitoring, or treatment by a licensed pesticide applicator makes sense.",
+    answer: "Not every ash needs removal. Emerald ash borer was detected in Hermon, so ash with thinning crowns, bark splits, or heavy woodpecker activity deserves a closer look. A local tree pro can assess the tree and explain whether removal, monitoring, or treatment by a licensed pesticide applicator makes sense.",
   },
   {
     question: "Do long driveways affect the job?",
@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     question: "Do you clear lots in Hermon?",
-    answer: "Yes. Lot clearing for house sites, driveways, views, and overgrown field edges is common on Hermon parcels. We mark what stays before cutting.",
+    answer: "Yes. Lot clearing for house sites, driveways, views, and overgrown field edges is common on Hermon parcels. The local pro marks what stays before cutting.",
   },
 ];
 
@@ -35,7 +35,7 @@ export default function Page() {
       lead="Hermon's rural and suburban parcels west of Bangor often have long driveways, open drop zones, and ash trees worth a closer look since emerald ash borer was detected in town."
       photo={photos.whitePineCoast}
       serviceName="Tree Service in Hermon, ME"
-      serviceDescription="Tree removal, trimming, stump grinding, hazardous ash removal, emergency storm work, and lot clearing for parcels in Hermon, Maine."
+      serviceDescription="Tree removal, trimming, stump grinding, hazardous ash removal, storm-damage tree work, and lot clearing for parcels in Hermon, Maine."
       areaServed={["Hermon, ME","Bangor, ME","Levant, ME","Carmel, ME"]}
       faqs={faqs}
       faqHeading="Hermon tree service questions"
@@ -45,7 +45,7 @@ export default function Page() {
     { href: "/tree-removal-bangor", label: "Tree removal in Bangor" },
     { href: "/tree-trimming-bangor", label: "Tree trimming and pruning" },
     { href: "/stump-grinding-bangor", label: "Stump grinding" },
-    { href: "/emergency-tree-service-bangor", label: "Emergency tree service" },
+    { href: "/emergency-tree-service-bangor", label: "Storm-damage tree requests" },
     { href: "/hazardous-ash-tree-removal-bangor", label: "Hazardous ash tree removal" },
     { href: "/lot-clearing-bangor", label: "Lot clearing" },
       ]}
@@ -75,12 +75,12 @@ export default function Page() {
           <li><Link href="/hazardous-ash-tree-removal-bangor">Hazardous ash tree removal</Link> for declining ash.</li>
           <li><Link href="/lot-clearing-bangor">Lot clearing</Link> for building sites, driveways, and field edges.</li>
           <li><Link href="/tree-trimming-bangor">Tree trimming</Link> and <Link href="/stump-grinding-bangor">stump grinding</Link>.</li>
-          <li><Link href="/emergency-tree-service-bangor">Emergency tree service</Link> after storms.</li>
+          <li><Link href="/emergency-tree-service-bangor">Storm-damage tree requests</Link> after storms.</li>
         </ul>
         <h2>Estimates in Hermon</h2>
         <p>
-          Estimates are free. We walk the property, look at access and drop zones, and give
-          you a clear scope and cleanup plan.
+          Estimates are free. A local tree pro walks the property, looks at access and
+          drop zones, and gives you a clear scope and cleanup plan.
         </p>
     </LocalPage>
   );

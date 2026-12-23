@@ -14,7 +14,7 @@ export const metadata = pageMetadata({
   title: "Tree Removal Bangor ME | Tree Service Near Bangor",
   absoluteTitle: true,
   description:
-    "Tree removal and trimming in Bangor, Maine with free estimates and fast response. Local crews for Brewer, Hampden, Orono, Old Town, and Penobscot County.",
+    "Tree removal and trimming in Bangor, Maine with free estimates and fast response. Connect with local tree pros in Brewer, Hampden, Orono, Old Town, and Penobscot County.",
   path: "/",
 });
 
@@ -25,17 +25,17 @@ const faqs = [
       "A tree that stands fully on your private lot is usually your decision, though Bangor can ask owners to deal with a private tree that has become a safety hazard. A tree in the street right-of-way or a city park is a public tree. Bangor’s ordinance requires written permission from the Public Works Director before anyone prunes or removes those trees.",
   },
   {
-    question: "How fast can you look at a tree in Bangor or Brewer?",
+    question: "How fast can a local pro look at a tree in Bangor or Brewer?",
     answer:
       "Call or send the form with the city, what the tree is doing, and whether it is on a house, vehicle, or wires. Storm calls that block a driveway or rest on a structure go first. Routine removals and trimming are scheduled after an estimate.",
   },
   {
     question: "Should an ash tree come down because of emerald ash borer?",
     answer:
-      "Not every ash needs removal. Emerald ash borer was found in Hermon, next to Bangor, and the city has been treating some public ash and removing hazardous ones. On private property, the useful questions are canopy dieback, bark splits, woodpecker flecking, and whether the tree can hit a house or road if it fails. We can look at the tree and tell you whether removal, monitoring, or a conversation with a licensed pesticide applicator makes sense.",
+      "Not every ash needs removal. Emerald ash borer was found in Hermon, next to Bangor, and the city has been treating some public ash and removing hazardous ones. On private property, the useful questions are canopy dieback, bark splits, woodpecker flecking, and whether the tree can hit a house or road if it fails. A local tree pro can look at the tree and tell you whether removal, monitoring, or a conversation with a licensed pesticide applicator makes sense.",
   },
   {
-    question: "Do you grind the stump after removal?",
+    question: "Is the stump ground after removal?",
     answer:
       "Stump grinding is a separate line on the estimate unless you ask for it with the removal. Grinding is usually the cleaner finish if you want to mow, plant, or rebuild a bed. Leaving a short stump is cheaper up front and harder to live with later.",
   },
@@ -59,7 +59,7 @@ const services = [
   },
   {
     href: "/emergency-tree-service-bangor",
-    title: "Emergency Tree Service",
+    title: "Storm-Damage Tree Requests",
     text: "Trees and limbs on homes, cars, and driveways after nor’easters, ice, and summer wind.",
   },
   {
@@ -106,9 +106,10 @@ export default function HomePage() {
               Professional Tree Removal & Trimming in Bangor, Maine — Free Estimates, Fast Response
             </h1>
             <p className="mt-4 max-w-xl text-lg leading-8 text-cream/90">
-              Bangor Tree Removal handles hazardous removals, pruning, stump grinding,
-              storm damage, and lot clearing for homeowners who need the work done safely
-              and the yard left usable. Call or send the form for a free estimate.
+              Bangor Tree Removal is a local referral service that connects homeowners
+              with independent local tree pros for hazardous removals, pruning, stump
+              grinding, storm damage, and lot clearing. Call or send the form for a free
+              estimate.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a
@@ -126,10 +127,10 @@ export default function HomePage() {
             </div>
             <ul className="mt-6 hidden gap-2 text-sm text-cream/90 sm:grid sm:grid-cols-2">
               <li>Free Estimates</li>
-              <li>Licensed & Insured</li>
+              <li>Licensed & Insured Local Pros</li>
               <li>Local Experts</li>
               <li>Fast Response</li>
-              <li>Emergency Service Available</li>
+              <li>Fast Local Response</li>
             </ul>
           </div>
           <div id="quote" className="scroll-mt-28 rounded-xl bg-paper p-5 text-ink shadow-lg">
@@ -150,8 +151,8 @@ export default function HomePage() {
         </h2>
         <p className="mt-3 max-w-3xl leading-7 text-muted">
           White pine, paper birch, maple, and spruce shape yards and woodlots from Bangor
-          to the coast. We care for these trees when they are healthy and handle them
-          safely when storms, age, or disease make them a hazard.
+          to the coast. Local tree pros care for these trees when they are healthy and
+          handle them safely when storms, age, or disease make them a hazard.
         </p>
         <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           <MainePhoto photo={photos.graftonBirches} />
@@ -206,10 +207,11 @@ export default function HomePage() {
           </p>
           <h2>What a free estimate covers</h2>
           <p>
-            We look at lean, cracks, root flare, targets under the tree, and whether a
-            chipper and truck can reach the work. You get a clear scope: what comes down
-            or gets pruned, how debris leaves the property, and whether stump grinding is
-            included. If the tree is a city street tree, we will say so. Those trees are
+            A local tree pro looks at lean, cracks, root flare, targets under the tree,
+            and whether a chipper and truck can reach the work. You get a clear scope:
+            what comes down or gets pruned, how debris leaves the property, and whether
+            stump grinding is included. If the tree is a city street tree, the pro should
+            say so. Those trees are
             not a homeowner hire; they go through Bangor Public Works.
           </p>
           <h2 id="lot-clearing">Lot clearing for building, views, and overgrown edges</h2>
@@ -217,14 +219,14 @@ export default function HomePage() {
             Lot clearing is selective when you want to keep healthy trees and open a house
             site, driveway, or field edge. It is heavier when brush, storm debris, and
             poor-quality stems have taken over a parcel in Hermon, Glenburn, or rural
-            Bangor. We walk the line you care about, mark what stays, and talk through
-            access for equipment before any cutting starts. Stumps can be ground or left
+            Bangor. The pro walks the line you care about, marks what stays, and talks
+            through access for equipment before any cutting starts. Stumps can be ground or left
             high if the next step is excavation.{" "}
             <Link href="/lot-clearing-bangor">More about lot clearing in Bangor</Link>.
           </p>
           <h2>Towns we serve</h2>
           <p>
-            Besides Bangor, crews cover{" "}
+            Besides Bangor, local tree pros serve{" "}
             <Link href="/tree-service-brewer-me">Brewer</Link>,{" "}
             <Link href="/tree-service-hampden-me">Hampden</Link>,{" "}
             <Link href="/tree-service-orono-me">Orono</Link>,{" "}
@@ -232,7 +234,7 @@ export default function HomePage() {
             <Link href="/tree-service-hermon-me">Hermon</Link>, and Glenburn, plus
             surrounding Penobscot County. See all{" "}
             <Link href="/service-areas">service areas</Link>. If you are just outside that list, send the
-            town name on the form and we will tell you whether the job is in range.
+            town name on the form and we will let you know whether a local pro can help in your area.
           </p>
         </div>
       </section>

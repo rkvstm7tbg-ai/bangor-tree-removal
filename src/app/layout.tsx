@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     template: "%s | Bangor Tree Removal",
   },
   description:
-    "Tree removal, trimming, stump grinding, and emergency tree service in Bangor, Maine. Free estimates for Brewer, Hampden, Orono, and Penobscot County.",
+    "Tree removal, trimming, stump grinding, and storm-damage tree requests in Bangor, Maine. Free estimates and connections with local tree pros in Brewer, Hampden, Orono, and Penobscot County.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     siteName: site.name,
     title: "Tree Removal Bangor ME | Bangor Tree Removal",
     description:
-      "Professional tree removal and trimming in Bangor, Maine. Free estimates, fast response, and emergency service across Penobscot County.",
+      "Connect with local tree pros for tree removal and trimming in Bangor, Maine. Free estimates and fast local response across Penobscot County.",
     url: site.url,
     images: [ogImage],
   },
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Tree Removal Bangor ME | Bangor Tree Removal",
     description:
-      "Professional tree removal and trimming in Bangor, Maine. Free estimates, fast response, and emergency service across Penobscot County.",
+      "Connect with local tree pros for tree removal and trimming in Bangor, Maine. Free estimates and fast local response across Penobscot County.",
     images: [ogImage.url],
   },
   ...(gscVerification ? { verification: { google: gscVerification } } : {}),

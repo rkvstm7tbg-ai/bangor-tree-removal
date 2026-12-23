@@ -13,11 +13,11 @@ export const metadata = pageMetadata({
 const faqs = [
   {
     question: "Does wet ground change how a tree is removed?",
-    answer: "It can. Saturated soil after snowmelt can weaken the root plate of a leaning tree, and soft lawns limit where heavy equipment can go. We look at the soil and access during the estimate and plan the removal around them.",
+    answer: "It can. Saturated soil after snowmelt can weaken the root plate of a leaning tree, and soft lawns limit where heavy equipment can go. A local pro looks at the soil and access during the estimate and plans the removal around them.",
   },
   {
     question: "Do you work on Marsh Island?",
-    answer: "Yes. Marsh Island and the surrounding Old Town neighborhoods are part of our regular service area for removal, trimming, stump grinding, and storm cleanup.",
+    answer: "Yes. Marsh Island and the surrounding Old Town neighborhoods are part of the regular service area for removal, trimming, stump grinding, and storm cleanup.",
   },
   {
     question: "Can you remove a tree that could reach the road?",
@@ -32,10 +32,10 @@ export default function Page() {
       breadcrumb="Tree Service Old Town ME"
       eyebrow="Old Town · Penobscot County, ME"
       title="Tree Service in Old Town, Maine"
-      lead="Old Town's river and island geography means older trees near water, and saturated soils after spring melt that matter when judging lean and root movement. We remove, trim, and clean up trees across town."
+      lead="Old Town's river and island geography means older trees near water, and saturated soils after spring melt that matter when judging lean and root movement. We connect Old Town homeowners with local tree pros who remove, trim, and clean up trees across town."
       photo={photos.marshIsland}
       serviceName="Tree Service in Old Town, ME"
-      serviceDescription="Tree removal, trimming, stump grinding, emergency storm work, and lot clearing for homes and lots in Old Town, Maine."
+      serviceDescription="Tree removal, trimming, stump grinding, storm-damage tree work, and lot clearing for homes and lots in Old Town, Maine."
       areaServed={["Old Town, ME","Orono, ME","Milford, ME","Bradley, ME"]}
       faqs={faqs}
       faqHeading="Old Town tree service questions"
@@ -45,7 +45,7 @@ export default function Page() {
     { href: "/tree-removal-bangor", label: "Tree removal in Bangor" },
     { href: "/tree-trimming-bangor", label: "Tree trimming and pruning" },
     { href: "/stump-grinding-bangor", label: "Stump grinding" },
-    { href: "/emergency-tree-service-bangor", label: "Emergency tree service" },
+    { href: "/emergency-tree-service-bangor", label: "Storm-damage tree requests" },
       ]}
     >
         <h2>River and island trees in Old Town</h2>
@@ -53,7 +53,7 @@ export default function Page() {
           Old Town is shaped by the Penobscot River, with Marsh Island at its center and
           neighborhoods spread along the water. Many of the older trees here grew up near
           the riverbank, where soils stay wet longer in spring and roots can sit in
-          saturated ground. When we judge a leaning tree in Old Town, the root plate and
+          saturated ground. When judging a leaning tree in Old Town, the root plate and
           the soil around it tell as much as the trunk and crown.
         </p>
         <p>
@@ -67,13 +67,14 @@ export default function Page() {
           <li><Link href="/tree-removal-bangor">Tree removal</Link> for leaning, dead, and storm-damaged trees.</li>
           <li><Link href="/tree-trimming-bangor">Tree trimming and pruning</Link> for clearance and crown cleaning.</li>
           <li><Link href="/stump-grinding-bangor">Stump grinding</Link> for old and new stumps.</li>
-          <li><Link href="/emergency-tree-service-bangor">Emergency tree service</Link> for trees on homes, cars, and driveways.</li>
+          <li><Link href="/emergency-tree-service-bangor">Storm-damage tree requests</Link> for trees on homes, cars, and driveways.</li>
           <li><Link href="/lot-clearing-bangor">Lot clearing</Link> for overgrown parcels and edges.</li>
         </ul>
         <h2>Estimates in Old Town</h2>
         <p>
-          Estimates are free. We look at the tree, the ground around it, targets below, and
-          access for equipment. We also serve neighboring Orono, Milford, and Bradley when
+          Estimates are free. A local tree pro looks at the tree, the ground around it,
+          targets below, and access for equipment. Local pros also serve neighboring Orono,
+          Milford, and Bradley when
           the site is reachable.
         </p>
     </LocalPage>
