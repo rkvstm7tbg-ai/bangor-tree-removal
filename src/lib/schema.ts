@@ -9,6 +9,8 @@ const areaServed = [
   "Veazie, ME",
   "Hermon, ME",
   "Glenburn, ME",
+  "Orrington, ME",
+  "Holden, ME",
   "Penobscot County, ME",
 ];
 

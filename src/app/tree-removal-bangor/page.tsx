@@ -115,6 +115,19 @@ export default function TreeRemovalPage() {
           <Link href="/tree-trimming-bangor">trimming</Link> if only part of the tree is
           the problem.
         </p>
+        <p>
+          For species-specific advice, see the{" "}
+          <Link href="/maine-tree-guides">Central and Eastern Maine tree guides</Link>,
+          including{" "}
+          <Link href="/hazardous-ash-tree-removal-bangor">hazardous ash tree removal</Link>{" "}
+          and{" "}
+          <Link href="/eastern-white-pine-removal-bangor">eastern white pine removal and trimming</Link>.
+          Nearby town pages cover{" "}
+          <Link href="/tree-service-brewer-me">Brewer</Link>,{" "}
+          <Link href="/tree-service-glenburn-me">Glenburn</Link>,{" "}
+          <Link href="/tree-service-veazie-me">Veazie</Link>, and other{" "}
+          <Link href="/service-areas">Penobscot County service areas</Link>.
+        </p>
       </article>
       <Faq items={faqs} heading="Tree removal questions" />
       <QuoteSection

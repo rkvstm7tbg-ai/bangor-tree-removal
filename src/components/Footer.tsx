@@ -44,6 +44,11 @@ export function Footer() {
                 Hazardous Ash Removal
               </Link>
             </li>
+            <li>
+              <Link href="/maine-tree-guides" className="hover:text-white">
+                Maine Tree Guides
+              </Link>
+            </li>
           </ul>
         </div>
         <div>

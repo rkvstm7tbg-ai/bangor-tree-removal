@@ -11,6 +11,8 @@ const paths = [
   "/emergency-tree-service-bangor",
   "/lot-clearing-bangor",
   "/hazardous-ash-tree-removal-bangor",
+  "/eastern-white-pine-removal-bangor",
+  "/maine-tree-guides",
   "/service-areas",
   ...townPages.map((town) => town.href),
   "/about",

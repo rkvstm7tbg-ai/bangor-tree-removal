@@ -10,7 +10,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({  title: "Tree Service Areas Near Bangor ME",
   description:
-    "Tree removal and trimming in Bangor, Brewer, Hampden, Orono, Old Town, Veazie, Hermon, Glenburn, and surrounding Penobscot County. Free estimates.",
+    "Tree removal and trimming in Bangor, Brewer, Hampden, Orono, Old Town, Veazie, Hermon, Glenburn, Orrington, Holden, and surrounding Penobscot County. Free estimates.",
   path: "/service-areas",
 });
 
@@ -18,7 +18,7 @@ const faqs = [
   {
     question: "Do you serve towns outside the list on this page?",
     answer:
-      "The regular area is Bangor and the nearby Penobscot County towns named here. If you are in a surrounding town such as Holden, Eddington, Orrington, or Levant, send the address. We will confirm whether a local pro can cover the job before scheduling.",
+      "The regular area is Bangor and the nearby Penobscot County towns named here. If you are in a surrounding Penobscot County town such as Eddington, Milford, Levant, or Carmel, send the address. We will confirm whether a local pro can cover the job before scheduling.",
   },
   {
     question: "Is travel included in the estimate?",
@@ -60,6 +60,7 @@ const towns = [
   },
   {
     name: "Veazie",
+    href: "/tree-service-veazie-me",
     text: "A small town between Bangor and Orono with residential lots and mature yard trees. Most jobs are single-tree removals, roof clearance pruning, and stumps left from earlier cuts.",
   },
   {
@@ -69,7 +70,18 @@ const towns = [
   },
   {
     name: "Glenburn",
+    href: "/tree-service-glenburn-me",
     text: "Wooded lots north of Bangor where wind hits taller pine and spruce. Storm trees often land across driveways. Clearing is as much about access and brush as it is about the one stem that fell.",
+  },
+  {
+    name: "Orrington",
+    href: "/tree-service-orrington-me",
+    text: "South of Brewer along Route 15 and the Penobscot River, with river-wind exposure and rural parcels in South Orrington. Common requests include storm-damaged trees, stump grinding, and clearing field edges.",
+  },
+  {
+    name: "Holden",
+    href: "/tree-service-holden-me",
+    text: "East of Brewer, with hilly wooded lots, the Route 1A corridor, and rural East Holden. Clearing for new builds and storm-damage cleanup are frequent requests.",
   },
 ];
 
@@ -86,7 +98,7 @@ export default function ServiceAreasPage() {
       <PageIntro
         eyebrow="Penobscot County"
         title="Tree Service Areas Around Bangor, Maine"
-        lead="Local tree pros serve Bangor and the towns that share its weather, roads, and tree cover: Brewer, Hampden, Orono, Old Town, Veazie, Hermon, Glenburn, and surrounding Penobscot County."
+        lead="Local tree pros serve Bangor and the towns that share its weather, roads, and tree cover: Brewer, Hampden, Orono, Old Town, Veazie, Hermon, Glenburn, Orrington, Holden, and surrounding Penobscot County."
       />
       <TrustBar />
       <section className="mx-auto max-w-6xl px-4 py-10">
@@ -144,6 +156,11 @@ export default function ServiceAreasPage() {
           <li>
             <Link href="/hazardous-ash-tree-removal-bangor" className="font-semibold text-moss underline">
               Hazardous ash tree removal
+            </Link>
+          </li>
+          <li>
+            <Link href="/maine-tree-guides" className="font-semibold text-moss underline">
+              Central and Eastern Maine tree guides
             </Link>
           </li>
           {townPages.map((town) => (

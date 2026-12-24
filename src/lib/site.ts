@@ -44,6 +44,8 @@ export const serviceCities = [
   "Veazie",
   "Hermon",
   "Glenburn",
+  "Orrington",
+  "Holden",
   "Other Penobscot County town",
 ] as const;
 
