@@ -52,7 +52,7 @@ export function localBusinessSchema() {
     },
     image: [
       `${site.url}/images/og-bangor-tree-removal.jpg`,
-      `${site.url}/images/maine-autumn-birches-acadia.jpg`,
+      `${site.url}/images/hazardous-dead-tree-leaning-home.jpg`,
     ],
     priceRange: "$",
     hasOfferCatalog: {

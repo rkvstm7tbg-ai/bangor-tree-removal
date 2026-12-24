@@ -87,15 +87,15 @@ export default function HomePage() {
           sizes="100vw"
           preload
           fetchPriority="high"
-          className="-z-20 object-cover object-center"
+          className="-z-20 -scale-x-100 object-cover object-right lg:object-center"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 -z-10 bg-gradient-to-r from-pine-deep/95 via-pine-deep/85 to-pine-deep/65"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-pine-deep/95 via-pine-deep/80 to-pine-deep/45"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 -z-10 bg-pine-deep/35 lg:bg-transparent"
+          className="absolute inset-0 -z-10 bg-pine-deep/20 lg:bg-transparent"
         />
         <div className="mx-auto grid max-w-6xl items-start gap-8 px-4 py-14 lg:grid-cols-[1.15fr_0.85fr] lg:py-20">
           <div>

@@ -5,7 +5,7 @@ export const ogImage = {
   url: "/images/og-bangor-tree-removal.jpg",
   width: 1200,
   height: 630,
-  alt: "Golden autumn birch trees in Maine",
+  alt: "Tree worker looking up at a large dead tree leaning toward a white house",
 };
 
 /**

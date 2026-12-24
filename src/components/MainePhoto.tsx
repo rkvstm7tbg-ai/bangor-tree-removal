@@ -30,13 +30,19 @@ export function MainePhoto({
       {showCaption ? (
         <figcaption className="px-4 py-3 text-sm text-muted">
           <span className="font-semibold text-pine">{photo.caption}</span>
-          <span className="block text-xs">
-            Photo:{" "}
-            <a href={photo.creditUrl} rel="noopener noreferrer" target="_blank">
-              {photo.credit}
-            </a>
-            , {photo.license}
-          </span>
+          {photo.credit ? (
+            <span className="block text-xs">
+              Photo:{" "}
+              {photo.creditUrl ? (
+                <a href={photo.creditUrl} rel="noopener noreferrer" target="_blank">
+                  {photo.credit}
+                </a>
+              ) : (
+                photo.credit
+              )}
+              {photo.license ? `, ${photo.license}` : null}
+            </span>
+          ) : null}
         </figcaption>
       ) : null}
     </figure>
